@@ -1,0 +1,28 @@
+{
+  "model": "distilbert-base-uncased",
+  "device": "cpu",
+  "n_train": 3000,
+  "n_val": 500,
+  "n_test": 372,
+  "epochs": 1,
+  "lr": 2e-05,
+  "batch_size": 32,
+  "max_len": 64,
+  "tfidf_baseline_test": {
+    "accuracy": 0.7285,
+    "f1_macro": 0.7194
+  },
+  "pretrained_head_test": {
+    "accuracy": 0.4167,
+    "f1_macro": 0.355
+  },
+  "fine_tuned_val": {
+    "accuracy": 0.858,
+    "f1_macro": 0.8575
+  },
+  "fine_tuned_test": {
+    "accuracy": 0.8145,
+    "f1_macro": 0.8118
+  },
+  "steps": 94
+}
